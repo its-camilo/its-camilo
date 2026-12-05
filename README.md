@@ -23,31 +23,16 @@ Systems & Computer Engineering student at the National University of Colombia (U
 
 Game development · Web development · Design patterns · Unity · Unreal Engine · React · Git · Team projects
 
-## 📊 GitHub Stats
-
-| <a href="https://github.com/its-camilo"><img align="center" src="https://github-readme-stats.vercel.app/api?username=its-camilo&show_icons=true&include_all_commits=true&hide_border=true" alt="Camilo's GitHub stats" /></a> | <a href="https://github.com/its-camilo"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=its-camilo&layout=compact&hide_border=true" alt="Camilo's top languages" /></a> |
-| --- | --- |
-
 ## 🚀 Featured projects
 
-<a href="https://github.com/its-camilo/observatorio-empleo-fce">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=its-camilo&repo=observatorio-empleo-fce&hide_border=true" />
-</a>
-<a href="https://github.com/its-camilo/galileo-live">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=its-camilo&repo=galileo-live&hide_border=true" />
-</a>
-<a href="https://github.com/its-camilo/nexum">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=its-camilo&repo=nexum&hide_border=true" />
-</a>
-<a href="https://github.com/its-camilo/agentic-nodes">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=its-camilo&repo=agentic-nodes&hide_border=true" />
-</a>
-<a href="https://github.com/its-camilo/unal-simulator">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=its-camilo&repo=unal-simulator&hide_border=true" />
-</a>
-<a href="https://github.com/its-camilo/cv-ai-generator">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=its-camilo&repo=cv-ai-generator&hide_border=true" />
-</a>
+| Project | What it does | Link |
+|---|---|---|
+| **Observatorio de Empleo FCE** | Job market observatory for the UIFCE, in production: job postings and courses with a clean dataset for Power BI | [Repo](https://github.com/its-camilo/observatorio-empleo-fce) |
+| **Galileo Live** | Voice-guided physics lab with computer vision; Meta Global AI Developer Hackathon | [Demo](https://galileo-live.vercel.app) |
+| **Nexum** | Plans a UNAL semester: course picks, priorities and saved timetables | [App](https://nexum-unal.vercel.app) |
+| **Agentic Nodes** | Multi-agent system in Python/TypeScript | [Repo](https://github.com/its-camilo/agentic-nodes) |
+| **Simulador UNAL Bogotá** | 3D campus simulator of UNAL Bogotá with real Bogotá time | [Demo](https://unal-simulator.vercel.app) |
+| **CV AI Generator** | AI-powered CV generator with PDF export | [App](https://cv-ai-generator-rho.vercel.app) |
 
 More projects with live demos:
 
