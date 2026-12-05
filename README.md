@@ -9,7 +9,8 @@ Systems & Computer Engineering student at the National University of Colombia (U
 - 🎓 Computer & Systems Engineering, UNAL Bogotá
 - 💼 Software Engineer at the Unidad de Informática, Facultad de Ciencias Económicas (UIFCE), UNAL
 - 🎮 Games in Unity and Unreal Engine, published on Google Play and itch.io
-- 🌱 Currently: 3D campus simulator of UNAL Bogotá, and the UNAL team for GSSC x COLOMBIA 2027
+
+[![Currently](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9DFF&vCenter=true&width=600&lines=Currently%3A+3D+campus+simulator+of+UNAL+Bogot%C3%A1;UNAL+team+for+GSSC+x+COLOMBIA+2027;Open+to+internships+2027-1)](https://git.io/typing-svg)
 
 ## 🧰 Technologies
 
@@ -54,3 +55,5 @@ Full list of projects and code: [Portfolio](https://its-camilo.github.io/portfol
 - 📱 [Google Play developer page](https://play.google.com/store/apps/dev?id=5796610576483017103)
 - 🔗 [Linktree](https://linktr.ee/its_camilo)
 - 🕹️ [itch.io](https://its-camilo.itch.io/)
+
+[![Thanks for visiting](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9DFF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+%F0%9F%91%8B;Let%27s+build+something+great+together;Open+to+internships+2027-1)](https://git.io/typing-svg)
