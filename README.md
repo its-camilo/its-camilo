@@ -1,6 +1,6 @@
 # Hi, I'm Camilo 👋
 
-<a href="https://git.io/typing-svg"><picture><source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=400&lines=Hi%2C+I%27m+Camilo+%F0%9F%91%8B;Systems+Engineering;Student+%40+UNAL;Game+Developer+%7C;Full-Stack+Developer"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Camilo+%F0%9F%91%8B;Systems+Engineering+Student+%40+UNAL;Game+Developer+%7C+Full-Stack+Developer" alt="Typing SVG"></picture></a>
+<a href="https://git.io/typing-svg"><picture><source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=400&height=100&groups=1,2,2&lines=Hi%2C+I%27m+Camilo+%F0%9F%91%8B;Systems+Engineering;Student+%40+UNAL;Game+Developer+%7C;Full-Stack+Developer"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Camilo+%F0%9F%91%8B;Systems+Engineering+Student+%40+UNAL;Game+Developer+%7C+Full-Stack+Developer" alt="Typing SVG"></picture></a>
 
 **Camilo Alejandro Lagos Malaver** · he/him
 
@@ -10,7 +10,7 @@ Systems & Computer Engineering student at the National University of Colombia (U
 - 💼 Software Engineer at the Unidad de Informática, Facultad de Ciencias Económicas (UIFCE), UNAL
 - 🎮 Games in Unity and Unreal Engine, published on Google Play and itch.io
 
-<a href="https://git.io/typing-svg"><picture><source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&vCenter=true&width=400&lines=Currently%3A;3D+campus+simulator;of+UNAL+Bogot%C3%A1;UNAL+team+for+GSSC;x+COLOMBIA+2027;Open+to+internships;2027-1"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&vCenter=true&width=840&lines=Currently%3A+3D+campus+simulator+of+UNAL+Bogot%C3%A1;UNAL+team+for+GSSC+x+COLOMBIA+2027;Open+to+internships+2027-1" alt="Currently"></picture></a>
+<a href="https://git.io/typing-svg"><picture><source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&vCenter=true&width=440&height=100&groups=2,2,2&lines=Currently%3A+3D+campus;simulator+of+UNAL+Bogot%C3%A1;UNAL+team+for+GSSC;x+COLOMBIA+2027;Open+to+internships;2027-1"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&vCenter=true&width=840&lines=Currently%3A+3D+campus+simulator+of+UNAL+Bogot%C3%A1;UNAL+team+for+GSSC+x+COLOMBIA+2027;Open+to+internships+2027-1" alt="Currently"></picture></a>
 
 ## 🧰 Technologies
 
@@ -56,4 +56,4 @@ Full list of projects and code: [Portfolio](https://its-camilo.github.io/portfol
 - 🔗 [Linktree](https://linktr.ee/its_camilo)
 - 🕹️ [itch.io](https://its-camilo.itch.io/)
 
-<a href="https://git.io/typing-svg"><picture><source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=400&lines=Thanks+for+visiting;my+profile!+%F0%9F%91%8B;Let%27s+build+something;great+together;Open+to+internships;2027-1"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=800&lines=Thanks+for+visiting+my+profile!+%F0%9F%91%8B;Let%27s+build+something+great+together;Open+to+internships+2027-1" alt="Thanks for visiting"></picture></a>
+<a href="https://git.io/typing-svg"><picture><source media="(max-width: 600px)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=400&height=100&groups=2,2,2&lines=Thanks+for+visiting;my+profile!+%F0%9F%91%8B;Let%27s+build+something;great+together;Open+to+internships;2027-1"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=2E9DFF&center=true&vCenter=true&width=800&lines=Thanks+for+visiting+my+profile!+%F0%9F%91%8B;Let%27s+build+something+great+together;Open+to+internships+2027-1" alt="Thanks for visiting"></picture></a>
