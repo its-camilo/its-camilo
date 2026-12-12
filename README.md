@@ -49,7 +49,7 @@ Full list of projects and code: [Portfolio](https://its-camilo.github.io/portfol
 ## 📫 Contact
 
 - ✉️ [camiloalejandrolagosmalaver@gmail.com](mailto:camiloalejandrolagosmalaver@gmail.com)
-- 𝕏 [X / Twitter — @its_camilo7123](https://x.com/its_camilo7123)
+- 𝕏 [X / Twitter — @itscamilox](https://x.com/itscamilox)
 - 🌐 [Portfolio](https://its-camilo.github.io/portfolio/)
 - 📄 [CV (Google Drive)](https://drive.google.com/drive/folders/10TAY8yCDxAuCCGQxvKdTVb6UMgaDsJb4?usp=sharing)
 - 📱 [Google Play developer page](https://play.google.com/store/apps/dev?id=5796610576483017103)
