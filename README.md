@@ -46,6 +46,14 @@ More projects with live demos:
 
 Full list of projects and code: [Portfolio](https://its-camilo.github.io/portfolio/) · [GitHub](https://github.com/its-camilo)
 
+## 🎁 My 2026 GitHub Wrapped
+
+<div align="center">
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=its-camilo&theme=0)](https://git-wrapped.com/profiles/its-camilo)
+
+</div>
+
 ## 📫 Contact
 
 - ✉️ [camiloalejandrolagosmalaver@gmail.com](mailto:camiloalejandrolagosmalaver@gmail.com)
